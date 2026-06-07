@@ -1,0 +1,24 @@
+{
+  "noticias": [
+    {
+      "id": "1",
+      "titulo_es": "Terechillas del Choapa clasifican al Torneo Delibera XV",
+      "titulo_en": "Terechillas del Choapa qualify for Delibera Tournament XV",
+      "resumen_es": "El equipo del Colegio Santa Teresa de Illapel avanzó a la etapa nacional del Torneo Delibera 2026 organizado por la Biblioteca del Congreso Nacional de Chile.",
+      "resumen_en": "The team from Colegio Santa Teresa de Illapel advanced to the national stage of the 2026 Delibera Tournament organized by Chile's National Library of Congress.",
+      "fecha": "2026-06-01",
+      "imagen": "",
+      "url": ""
+    },
+    {
+      "id": "2",
+      "titulo_es": "Cuatro parlamentarios otorgan patrocinio a la IJL",
+      "titulo_en": "Four legislators endorse the Youth Bill Initiative",
+      "resumen_es": "Los senadores Pedro Araya y Paulina Vodanovic, junto a los diputados Marco Sulantay e Irene Castillo, firmaron cartas de patrocinio para la reforma al royalty minero.",
+      "resumen_en": "Senators Pedro Araya and Paulina Vodanovic, along with Representatives Marco Sulantay and Irene Castillo, signed endorsement letters for the mining royalty reform.",
+      "fecha": "2026-06-05",
+      "imagen": "",
+      "url": ""
+    }
+  ]
+}

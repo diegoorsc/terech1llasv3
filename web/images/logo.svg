@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 262" role="img" aria-label="Logo Terechillas del Choapa">
+  <title>Terechillas del Choapa</title>
+
+  <!-- Círculo exterior -->
+  <circle cx="100" cy="100" r="88" fill="none" stroke="#1a2d5a" stroke-width="2.2"/>
+
+  <!-- Cordillera -->
+  <path d="M28,132 L58,80 L80,110 L108,62 L136,96 L160,70 L172,132"
+        fill="none" stroke="#1a2d5a" stroke-width="1.4" stroke-linejoin="round"/>
+
+  <!-- Estrella de 4 puntas (brillante) -->
+  <path d="M153,40 L155.5,48.5 L164,51 L155.5,53.5 L153,62 L150.5,53.5 L142,51 L150.5,48.5 Z"
+        fill="#1a2d5a"/>
+
+  <!-- CUERPO del animal (terechilla / chinchilla) -->
+  <!-- Cuerpo -->
+  <ellipse cx="99" cy="121" rx="23" ry="19" fill="none" stroke="#1a2d5a" stroke-width="1.5"/>
+  <!-- Cabeza -->
+  <circle cx="99" cy="94" r="16.5" fill="none" stroke="#1a2d5a" stroke-width="1.5"/>
+  <!-- Oreja izquierda -->
+  <ellipse cx="87" cy="80" rx="6" ry="9.5" fill="none" stroke="#1a2d5a" stroke-width="1.4"/>
+  <!-- Oreja derecha -->
+  <ellipse cx="111" cy="80" rx="6" ry="9.5" fill="none" stroke="#1a2d5a" stroke-width="1.4"/>
+  <!-- Ojos -->
+  <circle cx="92" cy="93" r="2.5" fill="#1a2d5a"/>
+  <circle cx="106" cy="93" r="2.5" fill="#1a2d5a"/>
+  <!-- Nariz -->
+  <ellipse cx="99" cy="100" rx="1.5" ry="1" fill="#1a2d5a"/>
+  <!-- Bigotes izquierda -->
+  <line x1="84" y1="99"  x2="96"  y2="100" stroke="#1a2d5a" stroke-width="0.9"/>
+  <line x1="84" y1="103" x2="96"  y2="102" stroke="#1a2d5a" stroke-width="0.9"/>
+  <!-- Bigotes derecha -->
+  <line x1="116" y1="99"  x2="103" y2="100" stroke="#1a2d5a" stroke-width="0.9"/>
+  <line x1="116" y1="103" x2="103" y2="102" stroke="#1a2d5a" stroke-width="0.9"/>
+  <!-- Cola enroscada -->
+  <path d="M122,127 Q143,116 136,103 Q129,91 119,104"
+        fill="none" stroke="#1a2d5a" stroke-width="2" stroke-linecap="round"/>
+  <!-- Patitas delanteras -->
+  <path d="M89,135 Q86,143 83,139" fill="none" stroke="#1a2d5a" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M109,135 Q112,143 115,139" fill="none" stroke="#1a2d5a" stroke-width="1.5" stroke-linecap="round"/>
+
+  <!-- Río (ondas) -->
+  <path d="M38,153 Q53,146 68,153 Q83,160 98,153 Q113,146 128,153 Q143,160 162,153"
+        fill="none" stroke="#1a2d5a" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M44,164 Q59,157 74,164 Q89,171 104,164 Q119,157 134,164 Q146,169 156,164"
+        fill="none" stroke="#1a2d5a" stroke-width="1.5" stroke-linecap="round"/>
+
+  <!-- Texto TERECHILLAS -->
+  <text x="100" y="213"
+        text-anchor="middle"
+        font-family="'Montserrat', 'Arial', sans-serif"
+        font-size="17.5"
+        font-weight="300"
+        letter-spacing="4.5"
+        fill="#1a2d5a">TERECHILLAS</text>
+
+  <!-- Líneas + DEL CHOAPA -->
+  <line x1="24" y1="223" x2="60"  y2="223" stroke="#1a2d5a" stroke-width="0.9"/>
+  <text x="100" y="227"
+        text-anchor="middle"
+        font-family="'Montserrat', 'Arial', sans-serif"
+        font-size="9"
+        letter-spacing="4"
+        fill="#1a2d5a">DEL CHOAPA</text>
+  <line x1="140" y1="223" x2="176" y2="223" stroke="#1a2d5a" stroke-width="0.9"/>
+
+  <!-- Tagline -->
+  <text x="100" y="244"
+        text-anchor="middle"
+        font-family="'Montserrat', 'Arial', sans-serif"
+        font-size="6.8"
+        letter-spacing="1.8"
+        fill="#1a2d5a">VOCES JÓVENES, FUTURO PARA TODOS</text>
+</svg>

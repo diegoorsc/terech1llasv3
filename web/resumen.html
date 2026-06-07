@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Resumen ejecutivo de la propuesta — Terechillas del Choapa, Torneo Delibera XV 2026.">
+  <title>Resumen · Terechillas del Choapa</title>
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=Plus+Jakarta+Sans:wght@400;500;600&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a href="#main" class="skip-link" data-i18n="a11y.skip">Saltar al contenido principal</a>
+
+  <!-- NAV -->
+  <nav class="site-nav" role="navigation" aria-label="Navegación principal">
+    <a href="index.html" class="nav-logo" aria-label="Terechillas del Choapa — Inicio">
+      <img src="images/logo.svg" alt="Logo Terechillas del Choapa" width="42" height="42">
+      <span class="nav-logo-text">Terechillas<br>del Choapa</span>
+    </a>
+    <button id="nav-toggle" aria-expanded="false" data-i18n-aria="nav.menu_aria" aria-controls="nav-menu">☰</button>
+    <ul class="nav-links" id="nav-menu" role="list">
+      <li><a href="index.html"          class="nav-link" data-i18n="nav.inicio">Inicio</a></li>
+      <li><a href="propuesta.html"      class="nav-link" data-i18n="nav.propuesta">Propuesta</a></li>
+      <li><a href="fundamentos.html"    class="nav-link" data-i18n="nav.fundamentos">Fundamentos</a></li>
+      <li><a href="resumen.html"        class="nav-link" data-i18n="nav.resumen">Resumen</a></li>
+      <li><a href="patrocinadores.html" class="nav-link" data-i18n="nav.patrocinadores">Patrocinadores</a></li>
+      <li><a href="equipo.html"         class="nav-link" data-i18n="nav.equipo">Equipo</a></li>
+      <li><a href="noticias.html"       class="nav-link" data-i18n="nav.noticias">Noticias</a></li>
+      <li><button id="lang-toggle" aria-live="polite" data-i18n-aria="nav.lang_aria">EN</button></li>
+    </ul>
+  </nav>
+
+  <main id="main">
+
+    <!-- PAGE HERO -->
+    <header class="page-hero">
+      <span class="supra" data-i18n="resumen.hero_supra">Resumen Ejecutivo</span>
+      <h1 data-i18n="resumen.hero_titulo">Síntesis de la Propuesta</h1>
+      <p class="hero-sub" data-i18n="resumen.hero_sub">Reforma al royalty minero para el desarrollo territorial equitativo</p>
+    </header>
+
+    <!-- RESUMEN BODY -->
+    <section class="section" aria-labelledby="resumen-main">
+      <p class="resumen-intro fade-in" id="resumen-main" data-i18n="resumen.intro">Chile enfrenta una paradoja: las comunas que sostienen su industria minera —motor de la economía nacional— son muchas veces las más rezagadas en desarrollo humano. Illapel, en la Región de Coquimbo, es un ejemplo claro de esta inequidad.</p>
+
+      <div class="resumen-grid">
+        <div class="resumen-card fade-in">
+          <h3 data-i18n="resumen.problema_t">El Problema Central</h3>
+          <p data-i18n="resumen.problema_c">La Ley N°21.591 (Royalty Minero) distribuye ingresos a los municipios mineros, pero en modalidad de «libre disposición»: sin destinos garantizados a educación, salud ni infraestructura. Esto permite que los recursos no lleguen a las necesidades más urgentes de las comunidades.</p>
+        </div>
+        <div class="resumen-card fade-in">
+          <h3 data-i18n="resumen.solucion_t">Nuestra Solución</h3>
+          <p data-i18n="resumen.solucion_c">Establecer destinos de gasto obligatorios en la ley, distribuyendo el royalty municipal en: 20% Educación · 20% Salud · 10% Infraestructura · 50% Fondo Intergeneracional Regional.</p>
+        </div>
+        <div class="resumen-card fade-in">
+          <h3 data-i18n="resumen.impacto_t">Impacto Esperado</h3>
+          <p data-i18n="resumen.impacto_c">Con esta reforma, cada peso del royalty minero tendrá un destino transparente y medible. Las comunas mineras podrán planificar inversión de largo plazo, reducir brechas de desarrollo y construir un futuro post-minero sostenible para sus habitantes.</p>
+        </div>
+      </div>
+
+      <div style="text-align:center; margin-top:1rem;">
+        <a href="pdfs/IJL-Terechillas.pdf" class="btn btn-download fade-in" download data-i18n="resumen.pdf_btn">Descargar IJL Completa (PDF)</a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="footer-logos">
+      <img src="images/logo.svg" alt="Logo Terechillas del Choapa" height="36">
+      <!-- <img src="images/logo-colegio.png" alt="Logo Colegio Santa Teresa" height="36"> -->
+    </div>
+    <p data-i18n="footer.proyecto">Proyecto de participación cívica · Torneo Delibera XV 2026</p>
+    <p data-i18n="footer.colegio">Colegio Santa Teresa · Illapel, Región de Coquimbo</p>
+    <p>© 2026 Terechillas del Choapa · <span data-i18n="footer.derechos">Todos los derechos reservados</span> · <a href="admin/" data-i18n="footer.admin">Panel de administración</a></p>
+  </footer>
+
+  <script src="translations.js" defer></script>
+  <script src="app.js" defer></script>
+</body>
+</html>

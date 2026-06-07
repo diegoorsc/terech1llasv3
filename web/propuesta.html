@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Propuesta de reforma al royalty minero — Iniciativa de Ley Juvenil, Terechillas del Choapa, Torneo Delibera XV 2026.">
+  <title>Propuesta · Terechillas del Choapa</title>
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=Plus+Jakarta+Sans:wght@400;500;600&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a href="#main" class="skip-link" data-i18n="a11y.skip">Saltar al contenido principal</a>
+
+  <!-- NAV -->
+  <nav class="site-nav" role="navigation" aria-label="Navegación principal">
+    <a href="index.html" class="nav-logo" aria-label="Terechillas del Choapa — Inicio">
+      <img src="images/logo.svg" alt="Logo Terechillas del Choapa" width="42" height="42">
+      <span class="nav-logo-text">Terechillas<br>del Choapa</span>
+    </a>
+    <button id="nav-toggle" aria-expanded="false" data-i18n-aria="nav.menu_aria" aria-controls="nav-menu">☰</button>
+    <ul class="nav-links" id="nav-menu" role="list">
+      <li><a href="index.html"          class="nav-link" data-i18n="nav.inicio">Inicio</a></li>
+      <li><a href="propuesta.html"      class="nav-link" data-i18n="nav.propuesta">Propuesta</a></li>
+      <li><a href="fundamentos.html"    class="nav-link" data-i18n="nav.fundamentos">Fundamentos</a></li>
+      <li><a href="resumen.html"        class="nav-link" data-i18n="nav.resumen">Resumen</a></li>
+      <li><a href="patrocinadores.html" class="nav-link" data-i18n="nav.patrocinadores">Patrocinadores</a></li>
+      <li><a href="equipo.html"         class="nav-link" data-i18n="nav.equipo">Equipo</a></li>
+      <li><a href="noticias.html"       class="nav-link" data-i18n="nav.noticias">Noticias</a></li>
+      <li><button id="lang-toggle" aria-live="polite" data-i18n-aria="nav.lang_aria">EN</button></li>
+    </ul>
+  </nav>
+
+  <main id="main">
+
+    <!-- PAGE HERO -->
+    <header class="page-hero">
+      <span class="supra" data-i18n="propuesta.hero_supra">Iniciativa de Ley Juvenil</span>
+      <h1 data-i18n="propuesta.hero_titulo">Reforma al Royalty Minero</h1>
+      <p class="hero-sub" data-i18n="propuesta.hero_sub">Ley N°21.591 · Destinos de Gasto Obligatorios</p>
+    </header>
+
+    <!-- DONUT SECTION -->
+    <section class="section" aria-labelledby="donut-titulo">
+      <div class="donut-section">
+        <div class="donut-wrap">
+          <canvas id="donut-canvas" role="img" aria-label="Gráfico de distribución del royalty: 20% Educación, 20% Salud, 10% Infraestructura, 50% Fondo Intergeneracional"></canvas>
+        </div>
+        <div class="donut-legend">
+          <h2 id="donut-titulo" data-i18n="propuesta.donut_titulo">Distribución del Royalty</h2>
+          <p class="section-subtitle" data-i18n="propuesta.donut_sub">Propuesta de destinos obligatorios de gasto</p>
+          <div class="legend-items" role="list">
+            <div class="legend-item fade-in" role="listitem">
+              <span class="legend-dot" style="background:#3d7a52;" aria-hidden="true"></span>
+              <div>
+                <div class="legend-pct" data-i18n="propuesta.seg1_pct">20%</div>
+                <div class="legend-label" data-i18n="propuesta.seg1_label">Educación</div>
+                <div class="legend-desc" data-i18n="propuesta.seg1_desc">Infraestructura escolar, becas y programas de capacitación técnica en comunas mineras.</div>
+              </div>
+            </div>
+            <div class="legend-item fade-in" role="listitem">
+              <span class="legend-dot" style="background:#3d78b8;" aria-hidden="true"></span>
+              <div>
+                <div class="legend-pct" data-i18n="propuesta.seg2_pct">20%</div>
+                <div class="legend-label" data-i18n="propuesta.seg2_label">Salud</div>
+                <div class="legend-desc" data-i18n="propuesta.seg2_desc">Postas rurales, equipamiento hospitalario y acceso a especialistas en zonas de extracción.</div>
+              </div>
+            </div>
+            <div class="legend-item fade-in" role="listitem">
+              <span class="legend-dot" style="background:#b85438;" aria-hidden="true"></span>
+              <div>
+                <div class="legend-pct" data-i18n="propuesta.seg3_pct">10%</div>
+                <div class="legend-label" data-i18n="propuesta.seg3_label">Infraestructura</div>
+                <div class="legend-desc" data-i18n="propuesta.seg3_desc">Vialidad, agua potable, alcantarillado y conectividad digital en territorios afectados.</div>
+              </div>
+            </div>
+            <div class="legend-item fade-in" role="listitem">
+              <span class="legend-dot" style="background:#6a8aaa;" aria-hidden="true"></span>
+              <div>
+                <div class="legend-pct" data-i18n="propuesta.seg4_pct">50%</div>
+                <div class="legend-label" data-i18n="propuesta.seg4_label">Fondo Intergeneracional</div>
+                <div class="legend-desc" data-i18n="propuesta.seg4_desc">Ahorro soberano administrado regionalmente para el desarrollo post-minero del territorio.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ARTICULADO -->
+    <section class="section section-crema" aria-labelledby="articulos-titulo">
+      <div class="section-header fade-in">
+        <h2 id="articulos-titulo" data-i18n="propuesta.articulo_titulo">Articulado Propuesto</h2>
+      </div>
+      <div class="articles-grid">
+        <article class="article-card fade-in">
+          <h3 data-i18n="propuesta.art1_titulo">Artículo 1 · Objeto</h3>
+          <p data-i18n="propuesta.art1_cuerpo">Modifícase la Ley N°21.591, que establece un royalty a la minería del cobre y del litio, incorporando destinos de gasto específicos y obligatorios para los ingresos percibidos por los municipios de comunas productoras, con el fin de garantizar desarrollo territorial sostenible.</p>
+        </article>
+        <article class="article-card fade-in">
+          <h3 data-i18n="propuesta.art2_titulo">Artículo 2 · Distribución Municipal</h3>
+          <p data-i18n="propuesta.art2_cuerpo">Los municipios de comunas productoras destinarán los recursos provenientes del royalty conforme a la siguiente distribución: a) 20% a Educación; b) 20% a Salud; c) 10% a Infraestructura y conectividad; d) 50% al Fondo de Desarrollo Intergeneracional Regional.</p>
+        </article>
+        <article class="article-card fade-in">
+          <h3 data-i18n="propuesta.art3_titulo">Artículo 3 · Fondo Intergeneracional</h3>
+          <p data-i18n="propuesta.art3_cuerpo">Créase el Fondo de Desarrollo Intergeneracional Regional (FDIR), administrado por el Gobierno Regional respectivo, destinado a financiar proyectos de diversificación económica y desarrollo post-minero del territorio, con horizonte de inversión de largo plazo no inferior a 20 años.</p>
+        </article>
+        <article class="article-card fade-in">
+          <h3 data-i18n="propuesta.art4_titulo">Artículo 4 · Transparencia y Rendición</h3>
+          <p data-i18n="propuesta.art4_cuerpo">Los municipios y Gobiernos Regionales deberán publicar trimestralmente informes de uso de los recursos del royalty, accesibles en plataformas digitales abiertas. La Contraloría General de la República supervisará el cumplimiento de esta norma.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- PDF DOWNLOAD -->
+    <section class="section" aria-label="Descarga el documento">
+      <div class="ijl-box fade-in">
+        <h3 data-i18n="fund.ijl_titulo">Iniciativa de Ley Juvenil Completa</h3>
+        <p data-i18n="fund.ijl_sub">Documento oficial presentado al Torneo Delibera XV · 2026</p>
+        <a href="pdfs/IJL-Terechillas.pdf" class="btn btn-download" download data-i18n="hero.cta_pdf">Descargar IJL (PDF)</a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="footer-logos">
+      <img src="images/logo.svg" alt="Logo Terechillas del Choapa" height="36">
+      <!-- <img src="images/logo-colegio.png" alt="Logo Colegio Santa Teresa" height="36"> -->
+    </div>
+    <p data-i18n="footer.proyecto">Proyecto de participación cívica · Torneo Delibera XV 2026</p>
+    <p data-i18n="footer.colegio">Colegio Santa Teresa · Illapel, Región de Coquimbo</p>
+    <p>© 2026 Terechillas del Choapa · <span data-i18n="footer.derechos">Todos los derechos reservados</span> · <a href="admin/" data-i18n="footer.admin">Panel de administración</a></p>
+  </footer>
+
+  <script src="translations.js" defer></script>
+  <script src="app.js" defer></script>
+</body>
+</html>

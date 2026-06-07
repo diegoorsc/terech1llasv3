@@ -1,0 +1,81 @@
+# ─── Decap CMS — Terechillas del Choapa ───────────────────────────────────────
+# Para activar:
+# 1. Sube el sitio a GitHub
+# 2. Conecta el repo en netlify.com
+# 3. Netlify → Site settings → Identity → Enable
+# 4. Identity → Services → Git Gateway → Enable
+# 5. Identity → Invite users → tu correo
+# 6. Visita https://tu-sitio.netlify.app/admin/
+
+backend:
+  name: git-gateway
+  branch: main
+
+# Subida de imágenes: van a web/images/, se sirven desde /images/
+media_folder:  "web/images"
+public_folder: "/images"
+
+# ─── Colecciones ──────────────────────────────────────────────────────────────
+collections:
+
+  # NOTICIAS — lista editable completa en un solo JSON
+  - name: "noticias"
+    label: "📰 Noticias"
+    files:
+      - name: "lista"
+        label: "Lista de Noticias"
+        file: "web/_data/noticias.json"
+        format: "json"
+        fields:
+          - name: noticias
+            label: Noticias
+            widget: list
+            summary: "{{fields.titulo_es}}"
+            fields:
+              - { name: id,          label: "ID único",         widget: string }
+              - { name: titulo_es,   label: "Título (ES)",       widget: string }
+              - { name: titulo_en,   label: "Title (EN)",        widget: string }
+              - { name: resumen_es,  label: "Resumen (ES)",      widget: text }
+              - { name: resumen_en,  label: "Summary (EN)",      widget: text }
+              - { name: fecha,       label: "Fecha",             widget: datetime, format: "YYYY-MM-DD", time_format: false }
+              - { name: imagen,      label: "Imagen",            widget: image,  required: false, default: "" }
+              - { name: url,         label: "Enlace externo",    widget: string, required: false, default: "" }
+
+  # EQUIPO — cuatro integrantes editables
+  - name: "equipo"
+    label: "🧑‍🤝‍🧑 Equipo"
+    files:
+      - name: "miembros"
+        label: "Integrantes del Equipo"
+        file: "web/_data/equipo.json"
+        format: "json"
+        fields:
+          - name: miembros
+            label: Integrantes
+            widget: list
+            summary: "{{fields.nombre}}"
+            fields:
+              - { name: nombre,   label: "Nombre",        widget: string }
+              - { name: rol_es,   label: "Rol (ES)",       widget: string }
+              - { name: rol_en,   label: "Role (EN)",      widget: string }
+              - { name: bio_es,   label: "Biografía (ES)", widget: text }
+              - { name: bio_en,   label: "Biography (EN)", widget: text }
+              - { name: foto,     label: "Foto",           widget: image, required: false, default: "" }
+
+  # PATROCINADORES — lista editable
+  - name: "patrocinadores"
+    label: "🤝 Patrocinadores"
+    files:
+      - name: "lista"
+        label: "Lista de Patrocinadores"
+        file: "web/_data/patrocinadores.json"
+        format: "json"
+        fields:
+          - name: patrocinadores
+            label: Patrocinadores
+            widget: list
+            summary: "{{fields.nombre}}"
+            fields:
+              - { name: nombre,    label: "Nombre completo",  widget: string }
+              - { name: cargo_es,  label: "Cargo (ES)",        widget: string }
+              - { name: cargo_en,  label: "Position (EN)",     widget: string }

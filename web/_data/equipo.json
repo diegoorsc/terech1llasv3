@@ -1,0 +1,36 @@
+{
+  "miembros": [
+    {
+      "nombre": "Sofía Carvajal",
+      "rol_es": "Vicepresidenta ALTEDI 2025",
+      "rol_en": "ALTEDI Vice-President 2025",
+      "bio_es": "La mente calculadora del grupo. Le fascina estar en constante aprendizaje y cree que el conocimiento es la base de la sabiduría. Sabia y racional, siempre un paso adelante.",
+      "bio_en": "The group's analytical mind. Passionate about lifelong learning and convinced that knowledge is the foundation of wisdom. Wise and rational, always one step ahead.",
+      "foto": "images/sofia-carvajal.jpg"
+    },
+    {
+      "nombre": "Sofía Trigo",
+      "rol_es": "Secretaria de Actas ALTEDI 2025",
+      "rol_en": "ALTEDI Secretary 2025",
+      "bio_es": "La mente sintiente y emocional del grupo. Noble y humana, siempre vibrante y positiva. Convencida de que la participación ciudadana es de las cosas más humanas que podemos hacer.",
+      "bio_en": "The group's empathetic heart. Noble and warm, always vibrant and positive. Convinced that civic participation is one of the most profoundly human things we can do.",
+      "foto": "images/sofia-trigo.jpg"
+    },
+    {
+      "nombre": "Diego Salas",
+      "rol_es": "Presidente · Delegado Tecnología ALTEDI 2025",
+      "rol_en": "President · Technology Delegate ALTEDI 2025",
+      "bio_es": "El científico loco del grupo. Ama la ciencia con impacto social, especialmente en lo legislativo. Siempre anda con una cámara en la mochila —capturar el mundo es también una forma de cambiarlo.",
+      "bio_en": "The group's \"mad scientist\". Loves science with social impact, especially in legislation. Always carries a camera in his backpack — capturing the world is also a way to change it.",
+      "foto": "images/diego-salas.jpg"
+    },
+    {
+      "nombre": "Florencia Dabed",
+      "rol_es": "Presidenta ALTEDI 2025",
+      "rol_en": "ALTEDI President 2025",
+      "bio_es": "La mente concreta que une al equipo. Ama leer y la historia, convencida de que la culturización es la manera más importante de aportar al mundo. La legislación bien comunicada logra exactamente eso.",
+      "bio_en": "The concrete mind that keeps the team together. Loves reading and history, convinced that civic education is the most powerful contribution to the world. Well-communicated legislation achieves exactly that.",
+      "foto": "images/florencia-dabed.jpg"
+    }
+  ]
+}
